@@ -1,5 +1,7 @@
 ## Recipe Getter
-Fetches a recipe for the user and reads the recipe's ingredients and steps on request. 
+Fetches a recipe for the user and reads the recipe's ingredients and steps on request.   
+
+We use a recipe database taken from [this kaggle link](https://www.kaggle.com/hugodarwood/epirecipes#epi_r.csv)  
 
 ## Commands
 ### Get a recipe
